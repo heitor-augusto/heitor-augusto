@@ -1,64 +1,48 @@
-<!-- Profile README for heitor-augusto -->
+# Oi, eu sou o Heitor 👋
 
-<div align="center">
+**Business Agent no Itaú Unibanco, em transição para Produto Digital**
 
-# Hi, I'm Heitor 👋
+Transformo necessidades do dia a dia em software que funciona, com apoio de agentes de IA. Defino o problema, os requisitos e as prioridades, coordeno os agentes, testo o resultado e decido o que segue em frente.
 
-**Business → Tech | Aspiring Product Manager (Investments & Digital Banking)**
+Venho de atendimento ao cliente e finanças. Tenho pós em Administração, MBA em Investments & Asset Allocation e certificação CEA.
 
+## Projetos
 
-</div>
+Os repositórios são privados por enquanto. Posso mostrar qualquer um deles em uma conversa.
 
----
+| Projeto | O que faz | Situação |
+|---|---|---|
+| **Personal Hub** | Aplicativo web que reúne filmes, receitas, músicas e compras, acessado pelo celular em rede privada. Python, FastAPI, JavaScript e Raspberry Pi | Em uso |
+| **Technology Intelligence** | Recebe links pelo Telegram, transcreve, resume e cataloga tecnologias com IA local. Mais de 340 catalogadas. Python, Ollama e Faster-Whisper | Em uso |
+| **ORQUESTRA** | Aplicativo de Windows que escolhe qual modelo de IA local faz cada tarefa. Python, PySide6 e Ollama | Pausado depois da medição |
 
-## 👨‍💻 About Me
+## O que aprendi com o ORQUESTRA
 
-* Diverse background across **customer operations** and **finance**; currently **Business Agent @ Itaú Unibanco**.
-* Postgrad in **Business Administration**, **MBA in Investments & Asset Allocation**, **CEA** certified.
-* Transitioning to **Product Management** (digital products), with a strong interest in **Investment squads**.
-* Ongoing B.Sc. in **Systems Analysis & Development**; learning **Java, C#, SQL, Docker & AWS**.
-* I believe in **inclusive, sustainable** products that make life simpler for real people.
+**A aposta:** modelos de IA gratuitos, rodando no meu computador, fariam parte da programação e reduziriam o uso de IA paga.
 
-> Purpose: **connect strategy, technology, and people** to build **scalable, high-impact products**.
+**O teste:** dei a dois modelos locais os mesmos 5 ajustes reais de código, com testes automáticos decidindo se deu certo.
 
----
+**O desfecho:** cada um resolveu só 1 dos 5. O aplicativo funcionava e tinha 1.661 testes aprovados, mas não entregava o ganho que justificava o projeto. Pausei em dezembro de 2026.
 
-## 🧰 Tech & Tools
+**Como opero hoje:**
+- Eu digo o que quero e aprovo duas vezes: o desenho e o resultado final.
+- O Claude planeja, divide o trabalho em etapas pequenas e confere as entregas.
+- O Codex escreve o código e critica o plano e o resultado.
+- Os modelos locais ficaram com o que fazem bem: transcrever, resumir e classificar.
 
-* Learning Languages: C · C++ · C# · Java (basics)
+## Como eu trabalho
 
-* Databases: SQL (fundamentals)
+- **Tarefas pequenas e escritas.** Cada uma tem objetivo, limite e critério de pronto.
+- **Quem faz não é quem confere.** Uma IA escreve o código e outra revisa.
+- **Medir antes de adotar.** Comparo a mesma tarefa com e sem a ferramenta nova.
+- **Parar também é decisão.** Encerro ou pauso o que não dá retorno, mesmo depois de investir tempo.
 
-* Currently Exploring: Programming logic · Git/GitHub · Product Management fundamentals
+**Sobre o código:** os agentes (Claude Code e Codex) escrevem a maior parte. Meu nível de programação é básico e está em evolução. Meu ponto forte é definir, coordenar, validar e decidir.
 
-* Product (TERA Course): Roadmapping · User Research · Agile/Scrum basics
+## Contato
 
-* OS/Dev Environment: Windows · VS Code
-
----
-
-## 🎯 Current Focus
-
-
-* Learning programming fundamentals & logic
-
-* Studying C++, C and C#
-
-* Practicing databases & SQL modeling
-
-* Taking a Product Management course @ TERA
+[LinkedIn](https://www.linkedin.com/in/augustohsx/) · [augusto.hssx@proton.me](mailto:augusto.hssx@proton.me)
 
 ---
 
-## 🛠️ How I Work
-
-* **Clarity first:** problem framing > solutioning
-* **Delivery:** small, iterative releases with user feedback
-* **Quality:** code reviews, testing, and observability from day one
-
----
-
-## 📫 Contact
-
-* Email: [augusto.hssx@proton.me](mailto:augusto.hssx@proton.me)
-* LinkedIn: [https://www.linkedin.com/in/augustohsx/](https://www.linkedin.com/in/augustohsx/)
+**In English:** Business Agent at Itaú Unibanco, moving into digital product management. I turn everyday needs into working software by directing AI coding agents: I define the problem, set priorities, validate the results and decide what ships. The agents write most of the code.
