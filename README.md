@@ -30,6 +30,18 @@ O código do Technology Intelligence está aberto em uma [versão de demonstraç
 - O Codex escreve o código e critica o plano e o resultado.
 - Os modelos locais ficaram com o que fazem bem: transcrever, resumir e classificar.
 
+## Meu método, em 7 passos
+
+É o roteiro que sigo nos projetos novos.
+
+1. **Entender.** Qual é o problema, para quem, como saber que deu certo e o que fica de fora.
+2. **Pesquisar.** Ver o que já existe pronto antes de construir, e testar cedo a aposta que pode derrubar o projeto.
+3. **Planejar.** Uma página, com riscos e etapas pequenas. Outras IAs criticam o plano.
+4. **Desenhar.** Telas, caminho dos dados e exemplos do tipo "se eu fizer isso, acontece aquilo". ✋ **Eu aprovo o desenho antes de começar o código.**
+5. **Construir.** Uma tarefa por etapa. Os exemplos viram testes, e cada envio passa por uma checagem automática. Se a mesma tarefa falhar duas vezes, o trabalho para e o plano é revisto.
+6. **Revisar.** Instalação do zero, testes, segurança e recuperação dos dados. ✋ **Eu uso, explico com as minhas palavras como funciona e aprovo.**
+7. **Aprender.** O que deu retrabalho vira lição para o próximo projeto.
+
 ## Como eu trabalho
 
 - **Tarefas pequenas e escritas.** Cada uma tem objetivo, limite e critério de pronto.
