@@ -8,12 +8,12 @@ Venho de atendimento ao cliente e finanças. Tenho pós em Administração, MBA 
 
 ## Projetos
 
-Os repositórios são privados por enquanto. Posso mostrar qualquer um deles em uma conversa.
+O código do Technology Intelligence está aberto em uma [versão de demonstração](https://github.com/heitor-augusto/technology-intelligence-demo). Os outros projetos são privados, e posso mostrar em uma conversa.
 
 | Projeto | O que faz | Situação |
 |---|---|---|
 | **Personal Hub** | Aplicativo web que reúne filmes, receitas, músicas e compras, acessado pelo celular em rede privada. Python, FastAPI, JavaScript e Raspberry Pi | Em uso |
-| **Technology Intelligence** | Recebe links pelo Telegram, transcreve, resume e cataloga tecnologias com IA local. Mais de 340 catalogadas. Python, Ollama e Faster-Whisper | Em uso |
+| **[Technology Intelligence](https://github.com/heitor-augusto/technology-intelligence-demo)** | Recebe links pelo Telegram, transcreve, resume e cataloga tecnologias com IA local. Mais de 340 catalogadas. Python, Ollama e Faster-Whisper | Em uso |
 | **ORQUESTRA** | Aplicativo de Windows que escolhe qual modelo de IA local faz cada tarefa. Python, PySide6 e Ollama | Pausado depois da medição |
 
 ## O que aprendi com o ORQUESTRA
